@@ -32,4 +32,6 @@ Contributions are welcome, whether that's improving translations, or fixing bugs
 
 MIT with an attribution requirement -- footer credits must remain visible. See [license.md](license.md) for details.
 
+The site icon is the calendar emoji from [Twemoji](https://github.com/jdecked/twemoji), licensed under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 Built by [Nonica.io](https://nonica.io)
