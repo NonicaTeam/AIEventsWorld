@@ -29,7 +29,8 @@ pnpm-debug.log*
 wrangler.toml
 
 # claude code
-.claude/
+.claude/*
+!.claude/settings.json
 
 # OS files
 .DS_Store
