@@ -1,7 +1,6 @@
 {
   "permissions": {
     "ask": [
-      "Bash",
       "Edit",
       "Write",
       "NotebookEdit",
