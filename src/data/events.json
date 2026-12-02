@@ -515,6 +515,23 @@
     }
   },
   {
+    "id": "accv-2026",
+    "name": "ACCV 2026",
+    "city": "Osaka",
+    "country": "Japan",
+    "countryCode": "JP",
+    "lat": 34.6915,
+    "lng": 135.4855,
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-18",
+    "mode": "in-person",
+    "url": "https://accv2026.org/",
+    "emoji": "🇯🇵",
+    "description": {
+      "en": "ACCV 2026 is the Asian Conference on Computer Vision, taking place December 14-18, 2026 at Grand Cube Osaka, Osaka."
+    }
+  },
+  {
     "id": "world-summit-ai-qatar-2026",
     "name": "World Summit AI Qatar 2026",
     "city": "Doha",
@@ -546,6 +563,74 @@
     "emoji": "🇺🇸",
     "description": {
       "en": "WACV 2027, the IEEE/CVF Winter Conference on Applications of Computer Vision, takes place January 4-8, 2027 at Disney Springs near Orlando, Florida, with workshops January 4-5 and the main conference January 6-8."
+    }
+  },
+  {
+    "id": "nldl-2027",
+    "name": "NLDL 2027",
+    "city": "Tromsø",
+    "country": "Norway",
+    "countryCode": "NO",
+    "lat": 69.681,
+    "lng": 18.975,
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-14",
+    "mode": "in-person",
+    "url": "https://www.nldl.org/",
+    "emoji": "🇳🇴",
+    "description": {
+      "en": "NLDL 2027 is the Northern Lights Deep Learning Conference, taking place January 12-14, 2027 at UiT The Arctic University of Norway, Tromsø."
+    }
+  },
+  {
+    "id": "ia-expo-internacional-2027",
+    "name": "IA Expo Internacional 2027",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "lat": 19.366,
+    "lng": -99.262,
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-30",
+    "mode": "in-person",
+    "url": "https://iaexpo.ai/",
+    "emoji": "🇲🇽",
+    "description": {
+      "en": "IA Expo Internacional 2027 is an AI expo, taking place January 28-30, 2027 at The Westin Santa Fe, Mexico City."
+    }
+  },
+  {
+    "id": "acm-iui-2027",
+    "name": "ACM IUI 2027",
+    "city": "Helsinki",
+    "country": "Finland",
+    "countryCode": "FI",
+    "lat": 60.1797,
+    "lng": 24.95,
+    "startDate": "2027-02-08",
+    "endDate": "2027-02-11",
+    "mode": "in-person",
+    "url": "https://iui.acm.org/2027/",
+    "emoji": "🇫🇮",
+    "description": {
+      "en": "ACM IUI 2027 is the ACM Conference on Intelligent User Interfaces, taking place February 8-11, 2027 at Paasitorni, Helsinki."
+    }
+  },
+  {
+    "id": "ai-devworld-2027",
+    "name": "AI DevWorld 2027",
+    "city": "Santa Clara",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 37.4045,
+    "lng": -121.9755,
+    "startDate": "2027-02-09",
+    "endDate": "2027-02-11",
+    "mode": "in-person",
+    "url": "https://www.developerweek.com/ai-devworld/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "AI DevWorld 2027 is an AI developer conference, taking place February 9-11, 2027 at Santa Clara Convention Center, Santa Clara."
     }
   },
   {
@@ -622,6 +707,23 @@
     }
   },
   {
+    "id": "ai-in-defence-summit-2027",
+    "name": "AI in Defence Summit 2027",
+    "city": "Brussels",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "lat": 50.8445,
+    "lng": 4.357,
+    "startDate": "2027-03-01",
+    "endDate": "2027-03-01",
+    "mode": "in-person",
+    "url": "https://aidefencesummit.eu",
+    "emoji": "🇧🇪",
+    "description": {
+      "en": "AI in Defence Summit 2027 is a summit on AI in defence, taking place March 1, 2027 at SQUARE Brussels, Brussels."
+    }
+  },
+  {
     "id": "amld-intelligence-summit-2027",
     "name": "AMLD Intelligence Summit 2027",
     "city": "Lausanne",
@@ -673,6 +775,23 @@
     }
   },
   {
+    "id": "data-festival-munich-2027",
+    "name": "DATA festival Munich 2027",
+    "city": "Munich",
+    "country": "Germany",
+    "countryCode": "DE",
+    "lat": 48.1325,
+    "lng": 11.5878,
+    "startDate": "2027-03-17",
+    "endDate": "2027-03-18",
+    "mode": "in-person",
+    "url": "https://barc.com/events/data-festival/",
+    "emoji": "🇩🇪",
+    "description": {
+      "en": "DATA festival Munich 2027 is a data and AI conference by BARC, taking place March 17-18, 2027 at Muffatwerk, Munich."
+    }
+  },
+  {
     "id": "ai-bharat-expo-2027",
     "name": "AI Bharat Expo 2027",
     "city": "New Delhi",
@@ -690,6 +809,23 @@
     }
   },
   {
+    "id": "global-ai-show-abu-dhabi-2027",
+    "name": "Global AI Show Abu Dhabi 2027",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "countryCode": "AE",
+    "lat": 24.45,
+    "lng": 54.6,
+    "startDate": "2027-03-23",
+    "endDate": "2027-03-24",
+    "mode": "in-person",
+    "url": "https://www.globalaishow.com/abu-dhabi/",
+    "emoji": "🇦🇪",
+    "description": {
+      "en": "Global AI Show Abu Dhabi 2027 is an AI summit, taking place March 23-24, 2027 at Space42 Arena, Abu Dhabi."
+    }
+  },
+  {
     "id": "ai-expo-taiwan-2027",
     "name": "AI EXPO Taiwan 2027",
     "city": "Taipei",
@@ -704,6 +840,40 @@
     "emoji": "🇹🇼",
     "description": {
       "en": "AI EXPO Taiwan 2027 takes place March 24-26, 2027 at the Taipei Expo Park Expo Dome in Taipei, Taiwan."
+    }
+  },
+  {
+    "id": "ai-summit-north-america-2027",
+    "name": "AI Summit North America 2027",
+    "city": "Chula Vista",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 32.6235,
+    "lng": -117.0989,
+    "startDate": "2027-03-30",
+    "endDate": "2027-04-01",
+    "mode": "in-person",
+    "url": "https://aisummitna.com/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "AI Summit North America 2027 is an enterprise AI agents and Copilot conference, taking place March 30 - April 1, 2027 at Gaylord Pacific Resort & Convention Center, Chula Vista."
+    }
+  },
+  {
+    "id": "leap-2027",
+    "name": "LEAP 2027",
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "countryCode": "SA",
+    "lat": 25.08,
+    "lng": 46.25,
+    "startDate": "2027-04-12",
+    "endDate": "2027-04-15",
+    "mode": "in-person",
+    "url": "https://onegiantleap.com/",
+    "emoji": "🇸🇦",
+    "description": {
+      "en": "LEAP 2027 is a global tech and AI event with the DeepFest AI programme, taking place April 12-15, 2027 at RECC Malham, Riyadh."
     }
   },
   {
@@ -758,6 +928,23 @@
     }
   },
   {
+    "id": "data-ai-warsaw-tech-summit-2027",
+    "name": "Data & AI Warsaw Tech Summit 2027",
+    "city": "Warsaw",
+    "country": "Poland",
+    "countryCode": "PL",
+    "lat": 52.2206,
+    "lng": 21.0405,
+    "startDate": "2027-04-21",
+    "endDate": "2027-04-22",
+    "mode": "hybrid",
+    "url": "https://dataiwarsaw.tech/",
+    "emoji": "🇵🇱",
+    "description": {
+      "en": "Data & AI Warsaw Tech Summit 2027 is a data and AI conference, taking place April 21-22, 2027 in Warsaw, Poland."
+    }
+  },
+  {
     "id": "ai-engineer-miami-2027",
     "name": "AI Engineer Miami 2027",
     "city": "Miami",
@@ -772,6 +959,23 @@
     "emoji": "🇺🇸",
     "description": {
       "en": "AI Engineer Miami 2027 is an AI engineering conference taking place April 26-27, 2027 at the Hyatt Regency Miami."
+    }
+  },
+  {
+    "id": "gitex-africa-2027",
+    "name": "GITEX Africa 2027",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "countryCode": "MA",
+    "lat": 31.62,
+    "lng": -8,
+    "startDate": "2027-04-26",
+    "endDate": "2027-04-28",
+    "mode": "in-person",
+    "url": "https://gitexafrica.com/",
+    "emoji": "🇲🇦",
+    "description": {
+      "en": "GITEX Africa 2027 is a tech and AI show, taking place April 26-28, 2027 in Marrakech, Morocco."
     }
   },
   {
@@ -843,6 +1047,23 @@
     }
   },
   {
+    "id": "budapest-data-ai-forum-2027",
+    "name": "Budapest Data+AI Forum 2027",
+    "city": "Budapest",
+    "country": "Hungary",
+    "countryCode": "HU",
+    "lat": 47.525,
+    "lng": 19.06,
+    "startDate": "2027-05-10",
+    "endDate": "2027-05-12",
+    "mode": "hybrid",
+    "url": "https://budapestdata.hu/en/",
+    "emoji": "🇭🇺",
+    "description": {
+      "en": "Budapest Data+AI Forum 2027 is a data and AI conference, taking place May 10-12, 2027 at Danubius Hotel Helia, Budapest."
+    }
+  },
+  {
     "id": "rise-of-ai-conference-2027",
     "name": "Rise of AI Conference 2027",
     "city": "Berlin",
@@ -857,6 +1078,23 @@
     "emoji": "🇩🇪",
     "description": {
       "en": "Rise of AI Conference 2027 takes place on May 12, 2027 in Berlin and virtually."
+    }
+  },
+  {
+    "id": "datafest-2027",
+    "name": "DataFest 2027",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 55.953,
+    "lng": -3.199,
+    "startDate": "2027-05-12",
+    "endDate": "2027-05-13",
+    "mode": "in-person",
+    "url": "https://thedatalab.com/datafest/",
+    "emoji": "🇬🇧",
+    "description": {
+      "en": "DataFest 2027 is a data and AI festival by The Data Lab, taking place May 12-13, 2027 at the Assembly Rooms, Edinburgh."
     }
   },
   {
@@ -877,6 +1115,23 @@
     }
   },
   {
+    "id": "data-innovation-summit-2027",
+    "name": "Data Innovation Summit 2027",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "lat": 59.403,
+    "lng": 17.945,
+    "startDate": "2027-05-18",
+    "endDate": "2027-05-20",
+    "mode": "in-person",
+    "url": "https://datainnovationsummit.com/",
+    "emoji": "🇸🇪",
+    "description": {
+      "en": "Data Innovation Summit 2027 is the largest data and AI event in the Nordics, taking place May 18-20, 2027 in Stockholm, Sweden."
+    }
+  },
+  {
     "id": "big-data-ai-world-frankfurt-2027",
     "name": "Big Data & AI World Frankfurt 2027",
     "city": "Frankfurt",
@@ -894,6 +1149,23 @@
     }
   },
   {
+    "id": "scsp-ai-plus-expo-2027",
+    "name": "AI+ Expo 2027",
+    "city": "Washington",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 38.9047,
+    "lng": -77.0228,
+    "startDate": "2027-05-24",
+    "endDate": "2027-05-25",
+    "mode": "in-person",
+    "url": "https://expo.scsp.ai/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "AI+ Expo 2027 is an AI expo by SCSP on AI, policy and national competitiveness, taking place May 24-25, 2027 at Walter E. Washington Convention Center, Washington."
+    }
+  },
+  {
     "id": "ai-week-milan-2027",
     "name": "AI Week Milan 2027",
     "city": "Milan",
@@ -908,6 +1180,23 @@
     "emoji": "🇮🇹",
     "description": {
       "en": "AI WEEK 2027, the Italian artificial intelligence event, takes place May 25-26, 2027 at Fiera Milano Rho in Milan, Italy."
+    }
+  },
+  {
+    "id": "ai-everything-mea-egypt-2027",
+    "name": "Ai Everything MEA Egypt 2027",
+    "city": "Cairo",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "lat": 30.02,
+    "lng": 31.43,
+    "startDate": "2027-06-01",
+    "endDate": "2027-06-02",
+    "mode": "in-person",
+    "url": "https://www.aieverythingegypt.com/",
+    "emoji": "🇪🇬",
+    "description": {
+      "en": "Ai Everything MEA Egypt 2027 is an AI expo and summit for the Middle East and Africa, taking place June 1-2, 2027 at Egypt International Exhibition Center, Cairo."
     }
   },
   {
@@ -962,6 +1251,57 @@
     }
   },
   {
+    "id": "mlsys-2027",
+    "name": "MLSys 2027",
+    "city": "Bellevue",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 47.6128,
+    "lng": -122.2003,
+    "startDate": "2027-06-21",
+    "endDate": "2027-06-25",
+    "mode": "in-person",
+    "url": "https://mlsys.org/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "MLSys 2027 is the Conference on Machine Learning and Systems, taking place June 21-25, 2027 in Bellevue, United States."
+    }
+  },
+  {
+    "id": "ai-engineer-worlds-fair-2027",
+    "name": "AI Engineer World's Fair 2027",
+    "city": "San Francisco",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 37.784,
+    "lng": -122.4011,
+    "startDate": "2027-06-29",
+    "endDate": "2027-07-01",
+    "mode": "in-person",
+    "url": "https://ai.engineer/worldsfair/2027",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "AI Engineer World's Fair 2027 is the largest AI engineering conference, taking place June 29 - July 1, 2027 at Moscone West, San Francisco."
+    }
+  },
+  {
+    "id": "pakdd-2027",
+    "name": "PAKDD 2027",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "lat": -41.29,
+    "lng": 174.78,
+    "startDate": "2027-06-29",
+    "endDate": "2027-07-02",
+    "mode": "in-person",
+    "url": "https://www.pakdd2027.org/",
+    "emoji": "🇳🇿",
+    "description": {
+      "en": "PAKDD 2027 is the Pacific-Asia Conference on Knowledge Discovery and Data Mining, taking place June 29 - July 2, 2027 in Wellington, New Zealand."
+    }
+  },
+  {
     "id": "raise-summit-2027",
     "name": "RAISE Summit 2027",
     "city": "Paris",
@@ -993,6 +1333,23 @@
     "emoji": "🇧🇷",
     "description": {
       "en": "ICML 2027, the 44th International Conference on Machine Learning, takes place July 31 - August 6, 2027 at Riocentro in Rio de Janeiro, Brazil."
+    }
+  },
+  {
+    "id": "ai4-2027",
+    "name": "Ai4 2027",
+    "city": "Las Vegas",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 36.1212,
+    "lng": -115.1697,
+    "startDate": "2027-08-02",
+    "endDate": "2027-08-05",
+    "mode": "in-person",
+    "url": "https://ai4.com/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "Ai4 2027 is an AI industry conference, taking place August 2-5, 2027 at The Venetian, Las Vegas."
     }
   },
   {
@@ -1098,6 +1455,23 @@
     }
   },
   {
+    "id": "unsolved-2027",
+    "name": "UNSOLVED 2027",
+    "city": "Vienna",
+    "country": "Austria",
+    "countryCode": "AT",
+    "lat": 48.2065,
+    "lng": 16.3653,
+    "startDate": "2027-09-29",
+    "endDate": "2027-10-01",
+    "mode": "in-person",
+    "url": "https://unsolved.how/2027",
+    "emoji": "🇦🇹",
+    "description": {
+      "en": "UNSOLVED 2027 is a global AI conference from the team behind TEDAI Vienna, taking place September 29 - October 1, 2027 at the Hofburg, Vienna."
+    }
+  },
+  {
     "id": "iccv-2027",
     "name": "ICCV 2027",
     "city": "Hong Kong",
@@ -1112,6 +1486,23 @@
     "emoji": "🇭🇰",
     "description": {
       "en": "ICCV 2027, the IEEE/CVF International Conference on Computer Vision, takes place October 2-8, 2027 in Hong Kong."
+    }
+  },
+  {
+    "id": "ecai-2027",
+    "name": "ECAI 2027",
+    "city": "Athens",
+    "country": "Greece",
+    "countryCode": "GR",
+    "lat": 37.9817,
+    "lng": 23.75,
+    "startDate": "2027-10-02",
+    "endDate": "2027-10-07",
+    "mode": "in-person",
+    "url": "https://ecai2027.org/",
+    "emoji": "🇬🇷",
+    "description": {
+      "en": "ECAI 2027 is the European Conference on Artificial Intelligence, taking place October 2-7, 2027 at Megaron Athens International Conference Centre, Athens."
     }
   },
   {
@@ -1163,6 +1554,23 @@
     "emoji": "🇪🇸",
     "description": {
       "en": "Big Data & AI World Madrid 2027 takes place October 27-28, 2027 at IFEMA Madrid in Madrid, Spain."
+    }
+  },
+  {
+    "id": "ai-expo-europe-2027",
+    "name": "AI Expo Europe 2027",
+    "city": "Bucharest",
+    "country": "Romania",
+    "countryCode": "RO",
+    "lat": 44.4396,
+    "lng": 26.0966,
+    "startDate": "2027-10-31",
+    "endDate": "2027-11-01",
+    "mode": "in-person",
+    "url": "https://aiexpoeurope.com/",
+    "emoji": "🇷🇴",
+    "description": {
+      "en": "AI Expo Europe 2027 is an AI expo, taking place October 31 - November 1, 2027 at Radisson Blu Hotel Bucharest, Bucharest."
     }
   },
   {
