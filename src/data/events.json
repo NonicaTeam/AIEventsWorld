@@ -583,23 +583,6 @@
     }
   },
   {
-    "id": "ieee-aixvr-2027",
-    "name": "IEEE AIxVR 2027",
-    "city": "Vancouver",
-    "country": "Canada",
-    "countryCode": "CA",
-    "lat": 49.2824,
-    "lng": -123.1212,
-    "startDate": "2027-01-25",
-    "endDate": "2027-01-27",
-    "mode": "in-person",
-    "url": "https://aivr.science.uu.nl/2027/",
-    "emoji": "🇨🇦",
-    "description": {
-      "en": "IEEE AIxVR 2027 is an IEEE conference on artificial intelligence and extended and virtual reality, taking place January 25-27, 2027 in Vancouver, Canada."
-    }
-  },
-  {
     "id": "ia-expo-internacional-2027",
     "name": "IA Expo Internacional 2027",
     "city": "Mexico City",
@@ -877,40 +860,6 @@
     }
   },
   {
-    "id": "evostar-2027",
-    "name": "EvoStar 2027",
-    "city": "Mainz",
-    "country": "Germany",
-    "countryCode": "DE",
-    "lat": 49.992,
-    "lng": 8.2371,
-    "startDate": "2027-03-31",
-    "endDate": "2027-04-02",
-    "mode": "hybrid",
-    "url": "https://www.evostar.org/2027/",
-    "emoji": "🇩🇪",
-    "description": {
-      "en": "EvoStar 2027 is a European event on bio-inspired artificial intelligence, taking place March 31 - April 2, 2027 in Mainz, Germany."
-    }
-  },
-  {
-    "id": "3dv-2027",
-    "name": "3DV 2027",
-    "city": "Thessaloniki",
-    "country": "Greece",
-    "countryCode": "GR",
-    "lat": 40.5977,
-    "lng": 22.9476,
-    "startDate": "2027-04-06",
-    "endDate": "2027-04-09",
-    "mode": "in-person",
-    "url": "https://3dvconf.github.io/2027/",
-    "emoji": "🇬🇷",
-    "description": {
-      "en": "3DV 2027 is the International Conference on 3D Vision, taking place April 6-9, 2027 at the Thessaloniki Concert Hall, Thessaloniki, Greece."
-    }
-  },
-  {
     "id": "leap-2027",
     "name": "LEAP 2027",
     "city": "Riyadh",
@@ -1098,23 +1047,6 @@
     }
   },
   {
-    "id": "ieee-satml-2027",
-    "name": "IEEE SaTML 2027",
-    "city": "Reykjavik",
-    "country": "Iceland",
-    "countryCode": "IS",
-    "lat": 64.146,
-    "lng": -21.9422,
-    "startDate": "2027-05-03",
-    "endDate": "2027-05-06",
-    "mode": "in-person",
-    "url": "https://satml.org/",
-    "emoji": "🇮🇸",
-    "description": {
-      "en": "IEEE SaTML 2027 is the IEEE Conference on Secure and Trustworthy Machine Learning, taking place May 3-6, 2027 in Reykjavik, Iceland."
-    }
-  },
-  {
     "id": "coling-2027",
     "name": "COLING 2027",
     "city": "Macau",
@@ -1163,23 +1095,6 @@
     "emoji": "🇭🇺",
     "description": {
       "en": "Budapest Data+AI Forum 2027 is a data and AI conference, taking place May 10-12, 2027 at Danubius Hotel Helia, Budapest."
-    }
-  },
-  {
-    "id": "the-web-conference-2027",
-    "name": "The Web Conference 2027",
-    "city": "Dublin",
-    "country": "Ireland",
-    "countryCode": "IE",
-    "lat": 53.342,
-    "lng": -6.2683,
-    "startDate": "2027-05-10",
-    "endDate": "2027-05-14",
-    "mode": "in-person",
-    "url": "https://www2027.thewebconf.org/",
-    "emoji": "🇮🇪",
-    "description": {
-      "en": "The Web Conference 2027 is an ACM conference on the web, data mining and AI, taking place May 10-14, 2027 at the Dublin Royal Convention Centre, Dublin, Ireland."
     }
   },
   {
@@ -1370,23 +1285,6 @@
     }
   },
   {
-    "id": "nodalida-2027",
-    "name": "NoDaLiDa 2027",
-    "city": "Copenhagen",
-    "country": "Denmark",
-    "countryCode": "DK",
-    "lat": 55.6618,
-    "lng": 12.5887,
-    "startDate": "2027-05-25",
-    "endDate": "2027-05-28",
-    "mode": "in-person",
-    "url": "https://cst.ku.dk/english/calendar/the-26th-nodalida-conference/",
-    "emoji": "🇩🇰",
-    "description": {
-      "en": "NoDaLiDa 2027 is the 26th Nordic conference on computational linguistics and natural language processing, taking place May 25-28, 2027 at the University of Copenhagen, Denmark."
-    }
-  },
-  {
     "id": "ai-everything-mea-egypt-2027",
     "name": "Ai Everything MEA Egypt 2027",
     "city": "Cairo",
@@ -1506,40 +1404,6 @@
     }
   },
   {
-    "id": "acm-facct-2027",
-    "name": "ACM FAccT 2027",
-    "city": "Vila Nova de Gaia",
-    "country": "Portugal",
-    "countryCode": "PT",
-    "lat": 41.1357,
-    "lng": -8.6185,
-    "startDate": "2027-06-21",
-    "endDate": "2027-06-24",
-    "mode": "in-person",
-    "url": "https://facctconference.org/2027/",
-    "emoji": "🇵🇹",
-    "description": {
-      "en": "ACM FAccT 2027 is the ACM Conference on Fairness, Accountability, and Transparency, taking place June 21-24, 2027 at Hilton Porto Gaia, Vila Nova de Gaia, Portugal."
-    }
-  },
-  {
-    "id": "icaps-2027",
-    "name": "ICAPS 2027",
-    "city": "Columbia",
-    "country": "United States",
-    "countryCode": "US",
-    "lat": 34.0008,
-    "lng": -81.0352,
-    "startDate": "2027-06-27",
-    "endDate": "2027-07-02",
-    "mode": "in-person",
-    "url": "https://icaps27.icaps-conference.org/",
-    "emoji": "🇺🇸",
-    "description": {
-      "en": "ICAPS 2027 is the International Conference on Automated Planning and Scheduling, taking place June 27 - July 2, 2027 in Columbia, South Carolina, United States."
-    }
-  },
-  {
     "id": "ai-engineer-worlds-fair-2027",
     "name": "AI Engineer World's Fair 2027",
     "city": "San Francisco",
@@ -1588,40 +1452,6 @@
     "emoji": "🇫🇷",
     "description": {
       "en": "RAISE Summit 2027 is an AI summit taking place July 7-8, 2027 at the Palais des Congrès, Paris."
-    }
-  },
-  {
-    "id": "gecco-2027",
-    "name": "GECCO 2027",
-    "city": "Kraków",
-    "country": "Poland",
-    "countryCode": "PL",
-    "lat": 50.0619,
-    "lng": 19.9369,
-    "startDate": "2027-07-12",
-    "endDate": "2027-07-16",
-    "mode": "in-person",
-    "url": "https://gecco-2027.sigevo.org/HomePage",
-    "emoji": "🇵🇱",
-    "description": {
-      "en": "GECCO 2027 is the Genetic and Evolutionary Computation Conference, taking place July 12-16, 2027 in Kraków, Poland."
-    }
-  },
-  {
-    "id": "edm-2027",
-    "name": "EDM 2027",
-    "city": "Adelaide",
-    "country": "Australia",
-    "countryCode": "AU",
-    "lat": -34.9209,
-    "lng": 138.5944,
-    "startDate": "2027-07-18",
-    "endDate": "2027-07-23",
-    "mode": "in-person",
-    "url": "https://educationaldatamining.org/edm2027/",
-    "emoji": "🇦🇺",
-    "description": {
-      "en": "EDM 2027 is the Educational Data Mining Conference on learning in the age of AI, held alongside the AI in Education conference (AIED) as part of the Festival of Learning, July 18-23, 2027 in Adelaide, Australia."
     }
   },
   {
@@ -1676,40 +1506,6 @@
     }
   },
   {
-    "id": "uai-2027",
-    "name": "UAI 2027",
-    "city": "Toronto",
-    "country": "Canada",
-    "countryCode": "CA",
-    "lat": 43.661,
-    "lng": -79.3832,
-    "startDate": "2027-08-16",
-    "endDate": "2027-08-20",
-    "mode": "in-person",
-    "url": "https://auai.org/uai2027/",
-    "emoji": "🇨🇦",
-    "description": {
-      "en": "UAI 2027 is the Conference on Uncertainty in Artificial Intelligence, taking place August 16-20, 2027 at The Carlu, Toronto, Canada."
-    }
-  },
-  {
-    "id": "icdar-2027",
-    "name": "ICDAR 2027",
-    "city": "Kuala Lumpur",
-    "country": "Malaysia",
-    "countryCode": "MY",
-    "lat": 3.139,
-    "lng": 101.6869,
-    "startDate": "2027-08-18",
-    "endDate": "2027-08-22",
-    "mode": "in-person",
-    "url": "https://icdar2027.org/",
-    "emoji": "🇲🇾",
-    "description": {
-      "en": "ICDAR 2027 is the 21st International Conference on Document Analysis and Recognition, taking place August 18-22, 2027 in Kuala Lumpur, Malaysia."
-    }
-  },
-  {
     "id": "the-ai-summit-australia-2027",
     "name": "The AI Summit Australia 2027",
     "city": "Melbourne",
@@ -1724,23 +1520,6 @@
     "emoji": "🇦🇺",
     "description": {
       "en": "The AI Summit Australia 2027 takes place August 23-25, 2027 at the Melbourne Convention and Exhibition Centre in Melbourne, Australia."
-    }
-  },
-  {
-    "id": "acm-recsys-2027",
-    "name": "ACM RecSys 2027",
-    "city": "Honolulu",
-    "country": "United States",
-    "countryCode": "US",
-    "lat": 21.283,
-    "lng": -157.837,
-    "startDate": "2027-08-23",
-    "endDate": "2027-08-27",
-    "mode": "in-person",
-    "url": "https://recsys.acm.org/recsys27/",
-    "emoji": "🇺🇸",
-    "description": {
-      "en": "ACM RecSys 2027 is the ACM Conference on Recommender Systems, taking place August 23-27, 2027 at Hilton Hawaiian Village, Honolulu, United States."
     }
   },
   {
@@ -1809,23 +1588,6 @@
     "emoji": "🇳🇿",
     "description": {
       "en": "MICCAI 2027, the International Conference on Medical Image Computing and Computer Assisted Intervention, takes place September 27 - October 1, 2027 at the New Zealand International Convention Centre in Auckland, New Zealand."
-    }
-  },
-  {
-    "id": "iros-2027",
-    "name": "IROS 2027",
-    "city": "Florence",
-    "country": "Italy",
-    "countryCode": "IT",
-    "lat": 43.7805,
-    "lng": 11.2489,
-    "startDate": "2027-09-27",
-    "endDate": "2027-10-01",
-    "mode": "in-person",
-    "url": "https://2027.ieee-iros.org/",
-    "emoji": "🇮🇹",
-    "description": {
-      "en": "IROS 2027 is the IEEE/RSJ International Conference on Intelligent Robots and Systems, taking place September 27 - October 1, 2027 at Fortezza da Basso, Florence, Italy."
     }
   },
   {
