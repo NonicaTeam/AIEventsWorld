@@ -549,40 +549,6 @@
     }
   },
   {
-    "id": "wacv-2027",
-    "name": "WACV 2027",
-    "city": "Orlando",
-    "country": "United States",
-    "countryCode": "US",
-    "lat": 28.3709,
-    "lng": -81.5193,
-    "startDate": "2027-01-04",
-    "endDate": "2027-01-08",
-    "mode": "in-person",
-    "url": "https://wacv.thecvf.com/Conferences/2027",
-    "emoji": "🇺🇸",
-    "description": {
-      "en": "WACV 2027, the IEEE/CVF Winter Conference on Applications of Computer Vision, takes place January 4-8, 2027 at Disney Springs near Orlando, Florida, with workshops January 4-5 and the main conference January 6-8."
-    }
-  },
-  {
-    "id": "nldl-2027",
-    "name": "NLDL 2027",
-    "city": "Tromsø",
-    "country": "Norway",
-    "countryCode": "NO",
-    "lat": 69.681,
-    "lng": 18.975,
-    "startDate": "2027-01-12",
-    "endDate": "2027-01-14",
-    "mode": "in-person",
-    "url": "https://www.nldl.org/",
-    "emoji": "🇳🇴",
-    "description": {
-      "en": "NLDL 2027 is the Northern Lights Deep Learning Conference, taking place January 12-14, 2027 at UiT The Arctic University of Norway, Tromsø."
-    }
-  },
-  {
     "id": "ia-expo-internacional-2027",
     "name": "IA Expo Internacional 2027",
     "city": "Mexico City",
@@ -597,23 +563,6 @@
     "emoji": "🇲🇽",
     "description": {
       "en": "IA Expo Internacional 2027 is an AI expo, taking place January 28-30, 2027 at The Westin Santa Fe, Mexico City."
-    }
-  },
-  {
-    "id": "acm-iui-2027",
-    "name": "ACM IUI 2027",
-    "city": "Helsinki",
-    "country": "Finland",
-    "countryCode": "FI",
-    "lat": 60.1797,
-    "lng": 24.95,
-    "startDate": "2027-02-08",
-    "endDate": "2027-02-11",
-    "mode": "in-person",
-    "url": "https://iui.acm.org/2027/",
-    "emoji": "🇫🇮",
-    "description": {
-      "en": "ACM IUI 2027 is the ACM Conference on Intelligent User Interfaces, taking place February 8-11, 2027 at Paasitorni, Helsinki."
     }
   },
   {
@@ -650,23 +599,6 @@
     "logo": "/logos/world-ai-cannes-festival-2027.png",
     "description": {
       "en": "World AI Cannes Festival (WAICF) 2027 takes place February 10-11, 2027 at the Palais des Festivals et des Congrès, Cannes."
-    }
-  },
-  {
-    "id": "aaai-27",
-    "name": "AAAI-27",
-    "city": "Montreal",
-    "country": "Canada",
-    "countryCode": "CA",
-    "lat": 45.5019,
-    "lng": -73.5674,
-    "startDate": "2027-02-16",
-    "endDate": "2027-02-23",
-    "mode": "in-person",
-    "url": "https://aaai.org/conference/aaai/aaai-27/",
-    "emoji": "🇨🇦",
-    "description": {
-      "en": "AAAI-27, the AAAI Conference on Artificial Intelligence, takes place February 16-23, 2027 in Montréal, Canada."
     }
   },
   {
@@ -1013,23 +945,6 @@
     }
   },
   {
-    "id": "aamas-2027",
-    "name": "AAMAS 2027",
-    "city": "Hanoi",
-    "country": "Vietnam",
-    "countryCode": "VN",
-    "lat": 21.0278,
-    "lng": 105.8342,
-    "startDate": "2027-05-03",
-    "endDate": "2027-05-07",
-    "mode": "in-person",
-    "url": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
-    "emoji": "🇻🇳",
-    "description": {
-      "en": "AAMAS 2027, the International Conference on Autonomous Agents and Multiagent Systems, takes place May 3-7, 2027 at the JW Marriott Hotel Hanoi in Hanoi, Vietnam."
-    }
-  },
-  {
     "id": "machine-learning-prague-2027",
     "name": "Machine Learning Prague 2027",
     "city": "Prague",
@@ -1044,23 +959,6 @@
     "emoji": "🇨🇿",
     "description": {
       "en": "Machine Learning Prague 2027 takes place May 3-5, 2027 in Prague, Czechia and online."
-    }
-  },
-  {
-    "id": "coling-2027",
-    "name": "COLING 2027",
-    "city": "Macau",
-    "country": "Macau",
-    "countryCode": "MO",
-    "lat": 22.1987,
-    "lng": 113.5439,
-    "startDate": "2027-05-09",
-    "endDate": "2027-05-14",
-    "mode": "in-person",
-    "url": "https://2027.coling-iccl.org/",
-    "emoji": "🇲🇴",
-    "description": {
-      "en": "COLING 2027, the 32nd International Conference on Computational Linguistics, takes place May 9-14, 2027 in Macau."
     }
   },
   {
@@ -1302,23 +1200,6 @@
     }
   },
   {
-    "id": "ijcnn-2027",
-    "name": "IJCNN 2027",
-    "city": "Cape Town",
-    "country": "South Africa",
-    "countryCode": "ZA",
-    "lat": -33.9249,
-    "lng": 18.4241,
-    "startDate": "2027-06-14",
-    "endDate": "2027-06-18",
-    "mode": "in-person",
-    "url": "https://ijcnn.org/2027",
-    "emoji": "🇿🇦",
-    "description": {
-      "en": "IJCNN 2027, the IEEE International Joint Conference on Neural Networks, takes place June 14-18, 2027 in Cape Town, South Africa."
-    }
-  },
-  {
     "id": "world-ai-show-indonesia-2027",
     "name": "World AI Show Indonesia 2027",
     "city": "Jakarta",
@@ -1353,23 +1234,6 @@
     }
   },
   {
-    "id": "cvpr-2027",
-    "name": "CVPR 2027",
-    "city": "Seattle",
-    "country": "United States",
-    "countryCode": "US",
-    "lat": 47.6062,
-    "lng": -122.3321,
-    "startDate": "2027-06-20",
-    "endDate": "2027-06-25",
-    "mode": "in-person",
-    "url": "https://cvpr.thecvf.com/Conferences/2027",
-    "emoji": "🇺🇸",
-    "description": {
-      "en": "CVPR 2027, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, takes place June 20-25, 2027 in Seattle."
-    }
-  },
-  {
     "id": "ai-for-good-global-summit-2027",
     "name": "AI for Good Global Summit 2027",
     "city": "Geneva",
@@ -1384,23 +1248,6 @@
     "emoji": "🇨🇭",
     "description": {
       "en": "The AI for Good Global Summit 2027 takes place June 21-24, 2027 at Palexpo, Geneva."
-    }
-  },
-  {
-    "id": "mlsys-2027",
-    "name": "MLSys 2027",
-    "city": "Bellevue",
-    "country": "United States",
-    "countryCode": "US",
-    "lat": 47.6128,
-    "lng": -122.2003,
-    "startDate": "2027-06-21",
-    "endDate": "2027-06-25",
-    "mode": "in-person",
-    "url": "https://mlsys.org/",
-    "emoji": "🇺🇸",
-    "description": {
-      "en": "MLSys 2027 is the Conference on Machine Learning and Systems, taking place June 21-25, 2027 in Bellevue, United States."
     }
   },
   {
@@ -1421,23 +1268,6 @@
     }
   },
   {
-    "id": "pakdd-2027",
-    "name": "PAKDD 2027",
-    "city": "Wellington",
-    "country": "New Zealand",
-    "countryCode": "NZ",
-    "lat": -41.29,
-    "lng": 174.78,
-    "startDate": "2027-06-29",
-    "endDate": "2027-07-02",
-    "mode": "in-person",
-    "url": "https://www.pakdd2027.org/",
-    "emoji": "🇳🇿",
-    "description": {
-      "en": "PAKDD 2027 is the Pacific-Asia Conference on Knowledge Discovery and Data Mining, taking place June 29 - July 2, 2027 in Wellington, New Zealand."
-    }
-  },
-  {
     "id": "raise-summit-2027",
     "name": "RAISE Summit 2027",
     "city": "Paris",
@@ -1452,23 +1282,6 @@
     "emoji": "🇫🇷",
     "description": {
       "en": "RAISE Summit 2027 is an AI summit taking place July 7-8, 2027 at the Palais des Congrès, Paris."
-    }
-  },
-  {
-    "id": "icml-2027",
-    "name": "ICML 2027",
-    "city": "Rio de Janeiro",
-    "country": "Brazil",
-    "countryCode": "BR",
-    "lat": -22.9776,
-    "lng": -43.4103,
-    "startDate": "2027-07-31",
-    "endDate": "2027-08-06",
-    "mode": "in-person",
-    "url": "https://icml.cc/Conferences/2027",
-    "emoji": "🇧🇷",
-    "description": {
-      "en": "ICML 2027, the 44th International Conference on Machine Learning, takes place July 31 - August 6, 2027 at Riocentro in Rio de Janeiro, Brazil."
     }
   },
   {
@@ -1489,23 +1302,6 @@
     }
   },
   {
-    "id": "ijcai-2027",
-    "name": "IJCAI 2027",
-    "city": "Kyoto",
-    "country": "Japan",
-    "countryCode": "JP",
-    "lat": 35.0116,
-    "lng": 135.7681,
-    "startDate": "2027-08-07",
-    "endDate": "2027-08-13",
-    "mode": "in-person",
-    "url": "https://2027.ijcai.org/",
-    "emoji": "🇯🇵",
-    "description": {
-      "en": "IJCAI 2027, the International Joint Conference on Artificial Intelligence, takes place August 7-13, 2027 in Kyoto, Japan."
-    }
-  },
-  {
     "id": "the-ai-summit-australia-2027",
     "name": "The AI Summit Australia 2027",
     "city": "Melbourne",
@@ -1520,23 +1316,6 @@
     "emoji": "🇦🇺",
     "description": {
       "en": "The AI Summit Australia 2027 takes place August 23-25, 2027 at the Melbourne Convention and Exhibition Centre in Melbourne, Australia."
-    }
-  },
-  {
-    "id": "ecml-pkdd-2027",
-    "name": "ECML PKDD 2027",
-    "city": "Eindhoven",
-    "country": "Netherlands",
-    "countryCode": "NL",
-    "lat": 51.4416,
-    "lng": 5.4697,
-    "startDate": "2027-08-30",
-    "endDate": "2027-09-03",
-    "mode": "in-person",
-    "url": "https://ecmlpkdd.org/2027/",
-    "emoji": "🇳🇱",
-    "description": {
-      "en": "ECML PKDD 2027, the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases, takes place August 30 - September 3, 2027 in Eindhoven, Netherlands."
     }
   },
   {
@@ -1574,23 +1353,6 @@
     }
   },
   {
-    "id": "miccai-2027",
-    "name": "MICCAI 2027",
-    "city": "Auckland",
-    "country": "New Zealand",
-    "countryCode": "NZ",
-    "lat": -36.8485,
-    "lng": 174.7633,
-    "startDate": "2027-09-27",
-    "endDate": "2027-10-01",
-    "mode": "in-person",
-    "url": "https://conferences.miccai.org/2027/en/",
-    "emoji": "🇳🇿",
-    "description": {
-      "en": "MICCAI 2027, the International Conference on Medical Image Computing and Computer Assisted Intervention, takes place September 27 - October 1, 2027 at the New Zealand International Convention Centre in Auckland, New Zealand."
-    }
-  },
-  {
     "id": "unsolved-2027",
     "name": "UNSOLVED 2027",
     "city": "Vienna",
@@ -1622,40 +1384,6 @@
     "emoji": "🇨🇭",
     "description": {
       "en": "AI+X Summit 2027 is a summit on AI and deep tech innovation, taking place September 30, 2027 at StageOne, Zurich, Switzerland."
-    }
-  },
-  {
-    "id": "iccv-2027",
-    "name": "ICCV 2027",
-    "city": "Hong Kong",
-    "country": "Hong Kong",
-    "countryCode": "HK",
-    "lat": 22.3193,
-    "lng": 114.1694,
-    "startDate": "2027-10-02",
-    "endDate": "2027-10-08",
-    "mode": "in-person",
-    "url": "https://iccv.thecvf.com/Conferences/2027",
-    "emoji": "🇭🇰",
-    "description": {
-      "en": "ICCV 2027, the IEEE/CVF International Conference on Computer Vision, takes place October 2-8, 2027 in Hong Kong."
-    }
-  },
-  {
-    "id": "ecai-2027",
-    "name": "ECAI 2027",
-    "city": "Athens",
-    "country": "Greece",
-    "countryCode": "GR",
-    "lat": 37.9817,
-    "lng": 23.75,
-    "startDate": "2027-10-02",
-    "endDate": "2027-10-07",
-    "mode": "in-person",
-    "url": "https://ecai2027.org/",
-    "emoji": "🇬🇷",
-    "description": {
-      "en": "ECAI 2027 is the European Conference on Artificial Intelligence, taking place October 2-7, 2027 at Megaron Athens International Conference Centre, Athens."
     }
   },
   {
