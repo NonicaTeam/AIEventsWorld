@@ -724,23 +724,6 @@
     }
   },
   {
-    "id": "mlds-2027-bengaluru",
-    "name": "MLDS 2027 Bengaluru",
-    "city": "Bengaluru",
-    "country": "India",
-    "countryCode": "IN",
-    "lat": 12.9716,
-    "lng": 77.5946,
-    "startDate": "2027-02-25",
-    "endDate": "2027-02-26",
-    "mode": "in-person",
-    "url": "https://mlds.analyticsindiamag.com/ai-conference-india-2027",
-    "emoji": "🇮🇳",
-    "description": {
-      "en": "MLDS 2027, Analytics India Magazine's Machine Learning Developers Summit, takes place February 25-26, 2027 in Bengaluru, India."
-    }
-  },
-  {
     "id": "ai-in-defence-summit-2027",
     "name": "AI in Defence Summit 2027",
     "city": "Brussels",
