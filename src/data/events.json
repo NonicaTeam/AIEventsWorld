@@ -549,6 +549,23 @@
     }
   },
   {
+    "id": "ai-house-davos-2027",
+    "name": "AI House Davos 2027",
+    "city": "Davos",
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "lat": 46.7918,
+    "lng": 9.821,
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-22",
+    "mode": "in-person",
+    "url": "https://www.aihousedavos.com/",
+    "emoji": "🇨🇭",
+    "description": {
+      "en": "AI House Davos 2027 is a program of AI sessions and discussions taking place January 18-22, 2027 in Davos, Switzerland. Attendance is by application."
+    }
+  },
+  {
     "id": "ia-expo-internacional-2027",
     "name": "IA Expo Internacional 2027",
     "city": "Mexico City",
@@ -580,6 +597,23 @@
     "emoji": "🇺🇸",
     "description": {
       "en": "AI DevWorld 2027 is an AI developer conference, taking place February 9-11, 2027 at Santa Clara Convention Center, Santa Clara."
+    }
+  },
+  {
+    "id": "generative-ai-expo-2027",
+    "name": "Generative AI Expo 2027",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 26.0975,
+    "lng": -80.1244,
+    "startDate": "2027-02-09",
+    "endDate": "2027-02-11",
+    "mode": "in-person",
+    "url": "https://www.generativeaiexpo.com/east/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "Generative AI Expo 2027 is a generative AI conference and expo for businesses, taking place February 9-11, 2027 at the Broward County Convention Center, Fort Lauderdale."
     }
   },
   {
@@ -656,6 +690,23 @@
     }
   },
   {
+    "id": "mlds-2027-hyderabad",
+    "name": "MLDS 2027 Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "countryCode": "IN",
+    "lat": 17.3891,
+    "lng": 78.3162,
+    "startDate": "2027-03-04",
+    "endDate": "2027-03-05",
+    "mode": "in-person",
+    "url": "https://mlds.analyticsindiamag.com/ai-conference-india-2027",
+    "emoji": "🇮🇳",
+    "description": {
+      "en": "MLDS 2027 Hyderabad is an agentic AI conference for developers, taking place March 4-5, 2027 at The Golkonda Resorts, Hyderabad."
+    }
+  },
+  {
     "id": "amld-intelligence-summit-2027",
     "name": "AMLD Intelligence Summit 2027",
     "city": "Lausanne",
@@ -670,6 +721,23 @@
     "emoji": "🇨🇭",
     "description": {
       "en": "AMLD Intelligence Summit 2027 takes place March 9-11, 2027 at the SwissTech Convention Center in Lausanne, Switzerland."
+    }
+  },
+  {
+    "id": "nexus-luxembourg-2027",
+    "name": "Nexus Luxembourg 2027",
+    "city": "Luxembourg",
+    "country": "Luxembourg",
+    "countryCode": "LU",
+    "lat": 49.6353,
+    "lng": 6.1717,
+    "startDate": "2027-03-09",
+    "endDate": "2027-03-10",
+    "mode": "in-person",
+    "url": "https://www.nexusluxembourg.com/",
+    "emoji": "🇱🇺",
+    "description": {
+      "en": "Nexus Luxembourg 2027 is an AI and tech summit taking place March 9-10, 2027 at Luxexpo The Box, Luxembourg City."
     }
   },
   {
@@ -704,6 +772,40 @@
     "emoji": "🇧🇷",
     "description": {
       "en": "GITEX AI LATAM 2027 takes place March 16-17, 2027 in São Paulo, Brazil."
+    }
+  },
+  {
+    "id": "future-intelligence-toulouse-2027",
+    "name": "Future Intelligence 2027",
+    "city": "Toulouse",
+    "country": "France",
+    "countryCode": "FR",
+    "lat": 43.6113,
+    "lng": 1.4344,
+    "startDate": "2027-03-16",
+    "endDate": "2027-03-16",
+    "mode": "in-person",
+    "url": "https://futureintelligence.tech/",
+    "emoji": "🇫🇷",
+    "description": {
+      "en": "Future Intelligence 2027 is a professional AI trade show and conference taking place March 16, 2027 at the Centre de Congrès Pierre Baudis, Toulouse."
+    }
+  },
+  {
+    "id": "mlds-2027-bengaluru",
+    "name": "MLDS 2027 Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "countryCode": "IN",
+    "lat": 12.9396,
+    "lng": 77.5968,
+    "startDate": "2027-03-16",
+    "endDate": "2027-03-17",
+    "mode": "in-person",
+    "url": "https://mlds.analyticsindiamag.com/ai-conference-bangalore-2027",
+    "emoji": "🇮🇳",
+    "description": {
+      "en": "MLDS 2027 Bengaluru is an agentic AI conference for developers, taking place March 16-17, 2027 at the NIMHANS Convention Centre, Bengaluru."
     }
   },
   {
@@ -758,6 +860,23 @@
     }
   },
   {
+    "id": "data-ai-security-summit-canada-2027",
+    "name": "Data, AI & Security Summit Canada 2027",
+    "city": "Toronto",
+    "country": "Canada",
+    "countryCode": "CA",
+    "lat": 43.6465,
+    "lng": -79.3918,
+    "startDate": "2027-03-23",
+    "endDate": "2027-03-25",
+    "mode": "in-person",
+    "url": "https://canada-dais.coriniumintelligence.com/",
+    "emoji": "🇨🇦",
+    "description": {
+      "en": "Data, AI & Security Summit Canada 2027 brings together data, AI and security leaders and includes CDAO & CAIO Canada, taking place March 23-25, 2027 at the Hyatt Regency Toronto."
+    }
+  },
+  {
     "id": "ai-expo-taiwan-2027",
     "name": "AI EXPO Taiwan 2027",
     "city": "Taipei",
@@ -789,6 +908,40 @@
     "emoji": "🇺🇸",
     "description": {
       "en": "AI Summit North America 2027 is an enterprise AI agents and Copilot conference, taking place March 30 - April 1, 2027 at Gaylord Pacific Resort & Convention Center, Chula Vista."
+    }
+  },
+  {
+    "id": "optimized-ai-conference-2027",
+    "name": "Optimized AI Conference 2027",
+    "city": "Atlanta",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 33.8839,
+    "lng": -84.466,
+    "startDate": "2027-03-31",
+    "endDate": "2027-04-01",
+    "mode": "in-person",
+    "url": "https://www.oaiconference.com/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "Optimized AI Conference (OAI) 2027 is a conference on running AI in production, taking place March 31 - April 1, 2027 at the Cobb Galleria Centre, Atlanta."
+    }
+  },
+  {
+    "id": "world-summit-ai-americas-2027",
+    "name": "World Summit AI Americas 2027",
+    "city": "Montreal",
+    "country": "Canada",
+    "countryCode": "CA",
+    "lat": 45.5051,
+    "lng": -73.5607,
+    "startDate": "2027-04-07",
+    "endDate": "2027-04-08",
+    "mode": "in-person",
+    "url": "https://americas.worldsummit.ai/",
+    "emoji": "🇨🇦",
+    "description": {
+      "en": "World Summit AI Americas 2027 is an AI summit taking place April 7-8, 2027 at the Palais des congrès de Montréal, Montreal."
     }
   },
   {
@@ -826,6 +979,40 @@
     }
   },
   {
+    "id": "genai-summit-eu-2027",
+    "name": "GenAI Summit EU 2027",
+    "city": "Valencia",
+    "country": "Spain",
+    "countryCode": "ES",
+    "lat": 39.4548,
+    "lng": -0.3534,
+    "startDate": "2027-04-13",
+    "endDate": "2027-04-14",
+    "mode": "hybrid",
+    "url": "https://genaisummit.eu/",
+    "emoji": "🇪🇸",
+    "description": {
+      "en": "GenAI Summit EU 2027 is a generative AI conference taking place April 13-14, 2027 at the Museu de les Ciències, Valencia, with a livestream of the main stage."
+    }
+  },
+  {
+    "id": "world-ai-show-philippines-2027",
+    "name": "World AI Show Philippines 2027",
+    "city": "Manila",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "lat": 14.5904,
+    "lng": 120.9804,
+    "startDate": "2027-04-13",
+    "endDate": "2027-04-14",
+    "mode": "in-person",
+    "url": "https://worldaishow.com/philippines/",
+    "emoji": "🇵🇭",
+    "description": {
+      "en": "World AI Show Philippines 2027 is an enterprise and public-sector AI summit organized by Trescon, taking place April 13-14, 2027 in Manila."
+    }
+  },
+  {
     "id": "ai-expo-korea-2027",
     "name": "AI EXPO KOREA 2027",
     "city": "Seoul",
@@ -840,6 +1027,57 @@
     "emoji": "🇰🇷",
     "description": {
       "en": "AI EXPO KOREA 2027 takes place April 14-16, 2027 at COEX Hall A in Seoul."
+    }
+  },
+  {
+    "id": "vilnius-ai-summit-2027",
+    "name": "Vilnius AI Summit 2027",
+    "city": "Vilnius",
+    "country": "Lithuania",
+    "countryCode": "LT",
+    "lat": 54.6951,
+    "lng": 25.2748,
+    "startDate": "2027-04-14",
+    "endDate": "2027-04-16",
+    "mode": "in-person",
+    "url": "https://ai.lt/",
+    "emoji": "🇱🇹",
+    "description": {
+      "en": "Vilnius AI Summit 2027 is an AI conference with talks and workshops, taking place April 14-16, 2027 at the Radisson Blu Hotel Lietuva, Vilnius."
+    }
+  },
+  {
+    "id": "ai-live-event-2027",
+    "name": "AI Live Event 2027",
+    "city": "Rotterdam",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "lat": 51.9205,
+    "lng": 4.4805,
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-15",
+    "mode": "in-person",
+    "url": "https://www.ai-live-event.nl/",
+    "emoji": "🇳🇱",
+    "description": {
+      "en": "AI Live Event 2027 is a Dutch event on AI in business, taking place April 15, 2027 at the World Trade Center Rotterdam."
+    }
+  },
+  {
+    "id": "all-things-ai-2027",
+    "name": "All Things AI 2027",
+    "city": "Raleigh",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 35.7735,
+    "lng": -78.6414,
+    "startDate": "2027-04-18",
+    "endDate": "2027-04-20",
+    "mode": "in-person",
+    "url": "https://allthingsai.org/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "All Things AI 2027 is an applied AI conference taking place April 18-20, 2027 at the Atlantic Union Bank Convention Center, Raleigh."
     }
   },
   {
@@ -942,6 +1180,57 @@
     "emoji": "🇲🇦",
     "description": {
       "en": "GITEX Africa 2027 is a tech and AI show, taking place April 26-28, 2027 in Marrakech, Morocco."
+    }
+  },
+  {
+    "id": "gaia-conference-2027",
+    "name": "GAIA Conference 2027",
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "lat": 57.6983,
+    "lng": 11.9891,
+    "startDate": "2027-04-27",
+    "endDate": "2027-04-28",
+    "mode": "in-person",
+    "url": "https://www.gaia.fish/2027",
+    "emoji": "🇸🇪",
+    "description": {
+      "en": "GAIA Conference 2027 is an applied AI conference taking place April 27, 2027 at Svenska Mässan, Gothenburg, with workshops on April 28."
+    }
+  },
+  {
+    "id": "ghana-ai-summit-2027",
+    "name": "Ghana AI Summit & Awards 2027",
+    "city": "Accra",
+    "country": "Ghana",
+    "countryCode": "GH",
+    "lat": 5.6054,
+    "lng": -0.1833,
+    "startDate": "2027-04-27",
+    "endDate": "2027-04-28",
+    "mode": "in-person",
+    "url": "https://ghanaaisummit.com/",
+    "emoji": "🇬🇭",
+    "description": {
+      "en": "Ghana AI Summit & Awards 2027 is an AI summit for government, business, investors and technologists, taking place April 27-28, 2027 at the Ghana Academy of Arts and Sciences, Accra."
+    }
+  },
+  {
+    "id": "mastering-ai-2027",
+    "name": "Mastering AI 2027",
+    "city": "Karlsruhe",
+    "country": "Germany",
+    "countryCode": "DE",
+    "lat": 49.0075,
+    "lng": 8.4025,
+    "startDate": "2027-04-28",
+    "endDate": "2027-04-29",
+    "mode": "in-person",
+    "url": "https://mastering-ai.eu/",
+    "emoji": "🇩🇪",
+    "description": {
+      "en": "Mastering AI 2027 is a German-language conference on building and running AI applications, taking place April 28-29, 2027 in Karlsruhe."
     }
   },
   {
@@ -1200,6 +1489,74 @@
     }
   },
   {
+    "id": "ai-power-2027",
+    "name": "AI+ Power 2027",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "countryCode": "HK",
+    "lat": 22.2826,
+    "lng": 114.1731,
+    "startDate": "2027-06-03",
+    "endDate": "2027-06-04",
+    "mode": "in-person",
+    "url": "https://www.aipluspower.com/",
+    "emoji": "🇭🇰",
+    "description": {
+      "en": "AI+ Power 2027 is a business AI exhibition and conference taking place June 3-4, 2027 at the Hong Kong Convention and Exhibition Centre."
+    }
+  },
+  {
+    "id": "ai-con-usa-2027",
+    "name": "AI Con USA 2027",
+    "city": "Seattle",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 47.6148,
+    "lng": -122.3346,
+    "startDate": "2027-06-06",
+    "endDate": "2027-06-11",
+    "mode": "hybrid",
+    "url": "https://aiconusa.ai/",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "AI Con USA 2027 is an AI and machine learning conference for software and technology teams, taking place June 6-11, 2027 in Seattle and online."
+    }
+  },
+  {
+    "id": "ai-in-production-2027",
+    "name": "AI in Production 2027",
+    "city": "Newcastle upon Tyne",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "lat": 54.973,
+    "lng": -1.6245,
+    "startDate": "2027-06-10",
+    "endDate": "2027-06-11",
+    "mode": "in-person",
+    "url": "https://ai-in-production.jumpingrivers.com/",
+    "emoji": "🇬🇧",
+    "description": {
+      "en": "AI in Production 2027 is a conference on building and running AI and machine learning systems, taking place June 10-11, 2027 at The Catalyst, Newcastle upon Tyne."
+    }
+  },
+  {
+    "id": "ai-global-summit-bologna-2027",
+    "name": "AI Global Summit 2027",
+    "city": "Bologna",
+    "country": "Italy",
+    "countryCode": "IT",
+    "lat": 44.5128,
+    "lng": 11.3687,
+    "startDate": "2027-06-10",
+    "endDate": "2027-06-12",
+    "mode": "in-person",
+    "url": "https://en.wemakefuture.it/next/events/ai-global-summit/",
+    "emoji": "🇮🇹",
+    "description": {
+      "en": "AI Global Summit 2027 is the AI summit of WMF - We Make Future, taking place June 10-12, 2027 at BolognaFiere, Bologna."
+    }
+  },
+  {
     "id": "world-ai-show-indonesia-2027",
     "name": "World AI Show Indonesia 2027",
     "city": "Jakarta",
@@ -1387,6 +1744,40 @@
     }
   },
   {
+    "id": "maicon-2027",
+    "name": "MAICON 2027",
+    "city": "Cleveland",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 41.5032,
+    "lng": -81.6943,
+    "startDate": "2027-10-04",
+    "endDate": "2027-10-07",
+    "mode": "in-person",
+    "url": "https://www.marketingaiinstitute.com/events/marketing-artificial-intelligence-conference",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "MAICON 2027 is an AI conference for marketing and business leaders by the Marketing AI Institute, taking place October 4-7, 2027 in Cleveland, Ohio."
+    }
+  },
+  {
+    "id": "world-ai-show-malaysia-2027",
+    "name": "World AI Show Malaysia 2027",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "lat": 3.1517,
+    "lng": 101.6942,
+    "startDate": "2027-10-05",
+    "endDate": "2027-10-06",
+    "mode": "in-person",
+    "url": "https://worldaishow.com/malaysia/",
+    "emoji": "🇲🇾",
+    "description": {
+      "en": "World AI Show Malaysia 2027 is an enterprise AI summit organized by Trescon, taking place October 5-6, 2027 in Kuala Lumpur."
+    }
+  },
+  {
     "id": "world-summit-ai-2027",
     "name": "World Summit AI 2027",
     "city": "Amsterdam",
@@ -1489,6 +1880,23 @@
     }
   },
   {
+    "id": "artificial-intelligence-live-2027",
+    "name": "Artificial Intelligence Live! 2027",
+    "city": "Orlando",
+    "country": "United States",
+    "countryCode": "US",
+    "lat": 28.4685,
+    "lng": -81.4671,
+    "startDate": "2027-11-14",
+    "endDate": "2027-11-19",
+    "mode": "in-person",
+    "url": "https://live360events.com/events/orlando-2027/ailive.aspx",
+    "emoji": "🇺🇸",
+    "description": {
+      "en": "Artificial Intelligence Live! 2027 is an AI developer conference, part of Live! 360 Tech Con, taking place November 14-19, 2027 at Royal Pacific Resort at Universal Orlando."
+    }
+  },
+  {
     "id": "agntsummit-nairobi-2027",
     "name": "AGNTSummit Nairobi 2027",
     "city": "Nairobi",
@@ -1503,6 +1911,23 @@
     "emoji": "🇰🇪",
     "description": {
       "en": "AGNTSummit Nairobi 2027 is an Agentic AI Foundation summit on AI agents, hosted by the Linux Foundation, taking place November 17-18, 2027 in Nairobi, Kenya."
+    }
+  },
+  {
+    "id": "big-data-conference-europe-2027",
+    "name": "Big Data Conference Europe 2027",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "countryCode": "BE",
+    "lat": 51.2458,
+    "lng": 4.4173,
+    "startDate": "2027-11-23",
+    "endDate": "2027-11-26",
+    "mode": "in-person",
+    "url": "https://bigdataconference.eu/",
+    "emoji": "🇧🇪",
+    "description": {
+      "en": "Big Data Conference Europe 2027 is an AI, cloud and data conference taking place November 24-26, 2027 at Kinepolis Antwerpen, Antwerp, with workshops on November 23."
     }
   },
   {
